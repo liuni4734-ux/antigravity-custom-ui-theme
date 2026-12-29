@@ -1,2 +1,40 @@
-# antigravity-custom-ui-theme
-Custom living UI theme prototype for Google Antigravity — bottom-to-top Google 4-color code wall, 68-way streams, fast Prism ripples, Designer Vinyl AI Trio (Claude, ChatGPT, DeepSeek).
+# Antigravity Custom UI Theme — Google Matrix Living
+
+一套为 **Google Antigravity** 设计的动态交互主题原型，融合了原生纯黑极简工作台、自下而上的谷歌四色渐变代码墙、68 路四向穿梭代码流、快速棱镜虹彩点击波纹，以及趴在输入框右上边缘的 **AI 三巨头潮玩盲盒 Q 版矢量宠物**（Claude · 原版 OpenAI 六叶结 ChatGPT · DeepSeek 小鲸鱼）。
+
+## ✨ 设计亮点
+
+- **清爽三栏悬浮桌面布局**：可折叠左侧会话栏 + 宽敞中央 Home / Chat 双视图画布 + 默认收纳的右侧 Auxiliary 辅助面板。
+- **自下而上谷歌四色渐变代码墙 + 68 路四向流动代码**：底层铺满细密等宽字符矩阵，呈现鲜明丝滑的 Google 蓝（`#4285F4`）→ 绿（`#34A853`）→ 黄（`#FBBC05`）→ 红（`#EA4335`）自下而上渐变光场，并叠加 68 路上下左右轻柔穿梭的高亮代码流。
+- **明快棱镜虹彩脉冲波纹**：点击界面任意空白处，向四周快速扩散（`speed: 7.8`）带字符瞬时跳变的谷歌四色虹彩光环。
+- **原生纯黑对话框 + 浅淡谷歌四色流光外框**：保留 Antigravity 原生纯黑基调（`#111319`），外圈环绕克制柔和的谷歌四色旋转流光带，右上角支持一键切换 **顺时针 ↻ / 逆时针 ↺** 流向。
+- **AI 三巨头潮玩盲盒 Q 版矢量宠物**：
+  - **Claude（暖橘）** · **ChatGPT（纯白 + 官方原版 OpenAI 六叶结矢量图标）** · **DeepSeek（深蓝小鲸鱼）**；
+  - 常驻右侧边缘不躲藏，头部（`±11.5°` 柔和拟人偏转）与眼睛实时紧盯鼠标；
+  - 支持 **原地高频利落连点小跳**、点击飘出 `+15 / +20 智力!` 特效字、累加侧边栏 `IQ` 数值与进度条，并发射专属色棱镜波纹；
+  - 联动打字节奏、`/swarm` 协同态、模型菜单里的星光「推理等级」滑块及思考状态，支持右上角 `🐾` 一键隐藏/召唤。
+
+## 🚀 在线预览（GitHub Pages）
+
+1. 打开本仓库的 **Settings → Pages**；
+2. 在 **Build and deployment → Branch** 中选择 `main` 分支与 `/ (root)` 目录并点击 **Save**；
+3. 等待约 1 分钟后即可通过 `https://liuni4734-ux.github.io/antigravity-custom-ui-theme/` 直接在线打开完整交互版！
+
+也可以直接下载 [`index.html`](./index.html) 双击在浏览器中本地打开。
+
+## 🎨 部署到本机 Antigravity 桌面端 App（v2.42.0+）
+
+在本地 **Antigravity Desktop App** 新建一个本地会话，直接发送以下 `/theme` 指令即可生成并应用配套的官方主题插件（配色 + CSS 动效 SVG 壁纸）：
+
+```text
+/theme 帮我创建一个深色自定义 UI 主题插件，命名为 "Google Matrix Living"，包含配色方案、代码语法高亮，以及用于 Home 和 Chat 视图的 CSS 动效 SVG 壁纸（支持 prefers-reduced-motion），设计规范如下：
+
+1. 整体基调与界面配色：
+- 极深蓝黑背景 (#05070C / #090D18)，原生纯黑对话框与输入框 (#111319)，侧边栏与卡片为深炭黑 (#0F1117)，保证高对比度与 WCAG AA 可读性。
+- 强调色与语法高亮呼应 Google 四色且克制耐看：Google 蓝 (#4285F4 / #60A5FA)、绿 (#34A853 / #4ADE80)、黄 (#FBBC05 / #FDE047)、红 (#EA4335 / #F87171)，柔和浅色边框点缀，不要刺眼霓虹。
+
+2. Home & Chat 动态 SVG 壁纸：
+- 铺满屏幕的细密等宽字符/代码矩阵底纹，呈现清晰的「自下而上」Google 蓝→绿→黄→红渐变色彩（底部饱满浓郁，向上平滑渐隐至深黑），叠加缓慢呼吸的 Google 四色柔光底灯。
+- 用纯 CSS 关键帧动画实现多组上下左右四向轻柔流动的 Google 四色高亮代码流，同时保持中央阅读与对话列干净清晰、不干扰文字阅读。
+- 在壁纸右下角偏中（贴近输入框上方视觉区域）点缀三只精致可爱的 Q 版矢量小吉祥物装饰（橘色 Claude 小团子、纯白带经典黑色 OpenAI 六叶结图标的 ChatGPT、深蓝 DeepSeek 小鲸鱼），带轻微呼吸浮动画。
+```
